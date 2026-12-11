@@ -1,0 +1,6 @@
+pkgname=rainbow
+pkgver=1.0
+pkgrel=0
+arch="noarch"
+pkgdesc="Hello, rainbow!"
+license="MIT"

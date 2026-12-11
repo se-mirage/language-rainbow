@@ -1,0 +1,4 @@
+SECTIONS
+{
+    .rainbow : { KEEP(*(.rainbow)) }
+}

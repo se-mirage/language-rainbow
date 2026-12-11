@@ -1,0 +1,2 @@
+SuperStrict
+Print "Hello, rainbow!"

@@ -1,0 +1,5 @@
+set_project("rainbow")
+task("greet")
+    on_run(function ()
+        print("Hello, rainbow!")
+    end)

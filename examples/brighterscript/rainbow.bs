@@ -1,0 +1,3 @@
+function greeting() as string
+    return "Hello, rainbow!"
+end function

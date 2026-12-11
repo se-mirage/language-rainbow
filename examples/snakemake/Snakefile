@@ -1,0 +1,3 @@
+rule rainbow:
+    output: "rainbow.txt"
+    shell: "printf '%s\\n' 'Hello, rainbow!' > {output}"

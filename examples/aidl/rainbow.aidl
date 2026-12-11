@@ -1,0 +1,3 @@
+interface IRainbow {
+    String greeting();
+}

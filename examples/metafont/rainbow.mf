@@ -1,0 +1,5 @@
+beginchar("R", 10pt#, 10pt#, 0);
+  pickup pencircle scaled 1pt;
+  draw (0,0)--(w,h);
+endchar;
+end

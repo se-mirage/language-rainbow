@@ -1,0 +1,3 @@
+MODULE Rainbow;
+
+greeting() = 'Hello, rainbow!';

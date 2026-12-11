@@ -1,0 +1,5 @@
+module Rainbow (
+    colors: output logic<3>,
+) {
+    assign colors = 3'd6;
+}

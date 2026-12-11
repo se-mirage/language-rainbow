@@ -1,0 +1,2 @@
+         SETLOC  4000
+PALETTE  OCT     00006

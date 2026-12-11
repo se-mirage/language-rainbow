@@ -1,0 +1,4 @@
+dml 1.4;
+device rainbow;
+
+param desc = "Hello, rainbow!";

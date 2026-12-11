@@ -1,0 +1,3 @@
+(rule
+ (alias rainbow)
+ (action (echo "Hello, rainbow!")))

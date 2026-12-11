@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(void) {
+    EXEC SQL BEGIN DECLARE SECTION;
+    char greeting[32] = "Hello, rainbow!";
+    EXEC SQL END DECLARE SECTION;
+    puts(greeting);
+    return 0;
+}

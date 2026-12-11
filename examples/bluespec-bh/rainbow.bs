@@ -1,0 +1,2 @@
+package Rainbow where
+  data Shade = Red | Orange | Yellow | Green | Blue | Violet deriving (Bits, Eq)

@@ -1,0 +1,556 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="142" viewBox="0 0 1120 142" role="img" aria-labelledby="title desc">
+  <title id="title">Language Rainbow</title>
+  <desc id="desc">Color chips sized by source bytes and sorted by hue.</desc>
+  <rect x="1" y="1" width="1118" height="140" rx="19" fill="#121522" stroke="#363950" stroke-width="2"/>
+  <text x="32" y="55" fill="#fafaff" font-family="system-ui,sans-serif" font-size="30" font-weight="700">Language Rainbow</text>
+  <text x="1088" y="54" text-anchor="end" fill="#c8cce0" font-family="system-ui,sans-serif" font-size="16">591 examples · 546 language groups</text>
+  <defs><clipPath id="strip"><rect x="32" y="89" width="1056" height="21" rx="10.5"/></clipPath></defs>
+  <g clip-path="url(#strip)">
+    <rect x="32.0000" y="89" width="0.1113" height="21" fill="#d4bec1"><title>Boo: 0.01%</title></rect>
+    <rect x="32.1053" y="89" width="0.3007" height="21" fill="#c22d40"><title>Scala: 0.03%</title></rect>
+    <rect x="32.4000" y="89" width="0.1007" height="21" fill="#cf142b"><title>Turing: 0.01%</title></rect>
+    <rect x="32.4947" y="89" width="0.2218" height="21" fill="#ff6375"><title>NetLogo: 0.02%</title></rect>
+    <rect x="32.7104" y="89" width="0.3165" height="21" fill="#de1d31"><title>Modelica: 0.03%</title></rect>
+    <rect x="33.0209" y="89" width="0.1218" height="21" fill="#ca0f21"><title>Scilab: 0.01%</title></rect>
+    <rect x="33.1367" y="89" width="0.1113" height="21" fill="#E22837"><title>mcfunction: 0.01%</title></rect>
+    <rect x="33.2420" y="89" width="0.3375" height="21" fill="#ba595e"><title>D: 0.03%</title></rect>
+    <rect x="33.5735" y="89" width="0.3744" height="21" fill="#572e30"><title>F*: 0.03%</title></rect>
+    <rect x="33.9419" y="89" width="0.1270" height="21" fill="#DE3941"><title>RouterOS Script: 0.01%</title></rect>
+    <rect x="34.0629" y="89" width="0.3744" height="21" fill="#D12127"><title>Thrift: 0.03%</title></rect>
+    <rect x="34.4313" y="89" width="0.4586" height="21" fill="#a54c4d"><title>UnrealScript: 0.04%</title></rect>
+    <rect x="34.8839" y="89" width="203.0459" height="21" fill="#701516"><title>Ruby: 19.23%</title></rect>
+    <rect x="237.9238" y="89" width="0.3165" height="21" fill="#a23738"><title>Wollok: 0.03%</title></rect>
+    <rect x="238.2343" y="89" width="0.1165" height="21" fill="#ed5051"><title>ReScript: 0.01%</title></rect>
+    <rect x="238.3448" y="89" width="0.2691" height="21" fill="#ff0000"><title>Asymptote: 0.02%</title></rect>
+    <rect x="238.6079" y="89" width="0.1218" height="21" fill="#ff0000"><title>BASIC: 0.01%</title></rect>
+    <rect x="238.7237" y="89" width="0.5059" height="21" fill="#ff0000"><title>Grammatical Framework: 0.05%</title></rect>
+    <rect x="239.2236" y="89" width="0.4691" height="21" fill="#FF0303"><title>JASS: 0.04%</title></rect>
+    <rect x="239.6867" y="89" width="0.8585" height="21" fill="#ff2b2b"><title>Mercury: 0.08%</title></rect>
+    <rect x="240.5393" y="89" width="0.2376" height="21" fill="#ff7f7f"><title>Ren&#x27;Py: 0.02%</title></rect>
+    <rect x="240.7708" y="89" width="0.3744" height="21" fill="#ff0000"><title>Witcher Script: 0.03%</title></rect>
+    <rect x="241.1392" y="89" width="0.1586" height="21" fill="#f50000"><title>Red: 0.01%</title></rect>
+    <rect x="241.2918" y="89" width="0.2112" height="21" fill="#de0000"><title>Promela: 0.02%</title></rect>
+    <rect x="241.4970" y="89" width="0.1270" height="21" fill="#DA3434"><title>CMake: 0.01%</title></rect>
+    <rect x="241.6181" y="89" width="0.3533" height="21" fill="#cc0000"><title>Pan: 0.03%</title></rect>
+    <rect x="241.9654" y="89" width="0.3428" height="21" fill="#c94949"><title>SmPL: 0.03%</title></rect>
+    <rect x="242.3022" y="89" width="0.3849" height="21" fill="#c42727"><title>Cap&#x27;n Proto: 0.04%</title></rect>
+    <rect x="242.6811" y="89" width="0.3007" height="21" fill="#b30000"><title>Idris: 0.03%</title></rect>
+    <rect x="242.9758" y="89" width="0.1639" height="21" fill="#990000"><title>Nearley: 0.01%</title></rect>
+    <rect x="243.1337" y="89" width="0.1165" height="21" fill="#800000"><title>Squirrel: 0.01%</title></rect>
+    <rect x="243.2442" y="89" width="0.5796" height="21" fill="#220000"><title>YARA: 0.05%</title></rect>
+    <rect x="243.8178" y="89" width="0.6533" height="21" fill="#ff4a48"><title>Cairo: 0.06%</title></rect>
+    <rect x="244.4651" y="89" width="0.1323" height="21" fill="#db5855"><title>Clojure: 0.01%</title></rect>
+    <rect x="244.5914" y="89" width="0.9480" height="21" fill="#d90e09"><title>JCL: 0.09%</title></rect>
+    <rect x="245.5334" y="89" width="0.1113" height="21" fill="#d90e09"><title>REXX: 0.01%</title></rect>
+    <rect x="245.6387" y="89" width="0.1165" height="21" fill="#d44a45"><title>Flix: 0.01%</title></rect>
+    <rect x="245.7492" y="89" width="0.5796" height="21" fill="#773b37"><title>Kaitai Struct: 0.05%</title></rect>
+    <rect x="246.3228" y="89" width="0.1165" height="21" fill="#ee1e10"><title>Pyret: 0.01%</title></rect>
+    <rect x="246.4333" y="89" width="0.4323" height="21" fill="#f44336"><title>Redscript: 0.04%</title></rect>
+    <rect x="246.8596" y="89" width="0.1270" height="21" fill="#dd1100"><title>Wolfram Language: 0.01%</title></rect>
+    <rect x="246.9806" y="89" width="0.1481" height="21" fill="#ff5847"><title>Reason: 0.01%</title></rect>
+    <rect x="247.1227" y="89" width="0.4849" height="21" fill="#c44536"><title>Smithy: 0.05%</title></rect>
+    <rect x="247.6016" y="89" width="191.0420" height="21" fill="#F05138"><title>Swift: 18.09%</title></rect>
+    <rect x="438.6376" y="89" width="0.4481" height="21" fill="#da7666"><title>B: 0.04%</title></rect>
+    <rect x="439.0797" y="89" width="0.2218" height="21" fill="#B34936"><title>SAS: 0.02%</title></rect>
+    <rect x="439.2954" y="89" width="0.4902" height="21" fill="#C76F5B"><title>Pep8: 0.05%</title></rect>
+    <rect x="439.7796" y="89" width="0.2060" height="21" fill="#ff4c1f"><title>Mojo: 0.02%</title></rect>
+    <rect x="439.9795" y="89" width="0.5849" height="21" fill="#e34c26"><title>HTML: 0.05%</title></rect>
+    <rect x="440.5584" y="89" width="0.1376" height="21" fill="#f95428"><title>Lobster: 0.01%</title></rect>
+    <rect x="440.6900" y="89" width="0.9112" height="21" fill="#882B0F"><title>ActionScript: 0.09%</title></rect>
+    <rect x="441.5952" y="89" width="0.1534" height="21" fill="#fb855d"><title>Genie: 0.01%</title></rect>
+    <rect x="441.7425" y="89" width="1.4164" height="21" fill="#d03600"><title>Jasmin: 0.13%</title></rect>
+    <rect x="443.1529" y="89" width="8.2840" height="21" fill="#c4a79c"><title>Max: 0.78%</title></rect>
+    <rect x="451.4309" y="89" width="0.1113" height="21" fill="#e16737"><title>MATLAB: 0.01%</title></rect>
+    <rect x="451.5361" y="89" width="0.1639" height="21" fill="#ff5f1f"><title>DataFlex: 0.01%</title></rect>
+    <rect x="451.6940" y="89" width="0.1376" height="21" fill="#a3522f"><title>IDL: 0.01%</title></rect>
+    <rect x="451.8256" y="89" width="0.4270" height="21" fill="#FF5000"><title>Ballerina: 0.04%</title></rect>
+    <rect x="452.2466" y="89" width="0.4481" height="21" fill="#4C3023"><title>LFE: 0.04%</title></rect>
+    <rect x="452.6886" y="89" width="0.4323" height="21" fill="#794932"><title>Yul: 0.04%</title></rect>
+    <rect x="453.1149" y="89" width="0.9848" height="21" fill="#bb8368"><title>Pro*C: 0.09%</title></rect>
+    <rect x="454.0937" y="89" width="0.5217" height="21" fill="#8a4a2b"><title>METAFONT: 0.05%</title></rect>
+    <rect x="454.6094" y="89" width="0.7743" height="21" fill="#AA6746"><title>Solidity: 0.07%</title></rect>
+    <rect x="455.3778" y="89" width="0.3165" height="21" fill="#89421e"><title>Dune: 0.03%</title></rect>
+    <rect x="455.6883" y="89" width="0.2954" height="21" fill="#341708"><title>Forth: 0.03%</title></rect>
+    <rect x="455.9777" y="89" width="0.2323" height="21" fill="#dea584"><title>Rust: 0.02%</title></rect>
+    <rect x="456.2040" y="89" width="0.2691" height="21" fill="#dea584"><title>Skip: 0.02%</title></rect>
+    <rect x="456.4671" y="89" width="0.2428" height="21" fill="#FC792D"><title>Jac: 0.02%</title></rect>
+    <rect x="456.7039" y="89" width="0.7533" height="21" fill="#ec915c"><title>Zig: 0.07%</title></rect>
+    <rect x="457.4512" y="89" width="0.8427" height="21" fill="#c37240"><title>Faust: 0.08%</title></rect>
+    <rect x="458.2880" y="89" width="0.2797" height="21" fill="#FF6800"><title>GSC: 0.03%</title></rect>
+    <rect x="458.5616" y="89" width="0.2533" height="21" fill="#FFCFAB"><title>GCC Machine Description: 0.02%</title></rect>
+    <rect x="458.8090" y="89" width="0.2533" height="21" fill="#d37327"><title>FPP: 0.02%</title></rect>
+    <rect x="459.0563" y="89" width="0.1270" height="21" fill="#FF790B"><title>Euphoria: 0.01%</title></rect>
+    <rect x="459.1773" y="89" width="0.4954" height="21" fill="#8D6747"><title>Monkey C: 0.05%</title></rect>
+    <rect x="459.6668" y="89" width="0.3849" height="21" fill="#88562A"><title>Golo: 0.04%</title></rect>
+    <rect x="460.0457" y="89" width="0.1955" height="21" fill="#cd6400"><title>BlitzMax: 0.02%</title></rect>
+    <rect x="460.2351" y="89" width="0.1534" height="21" fill="#ef7a08"><title>OCaml: 0.01%</title></rect>
+    <rect x="460.3825" y="89" width="0.2639" height="21" fill="#FFDAB3"><title>Rez: 0.02%</title></rect>
+    <rect x="460.6403" y="89" width="0.3744" height="21" fill="#d67711"><title>Zimpl: 0.03%</title></rect>
+    <rect x="461.0087" y="89" width="0.3218" height="21" fill="#9d5200"><title>Ragel: 0.03%</title></rect>
+    <rect x="461.3245" y="89" width="0.2849" height="21" fill="#dbb284"><title>Pawn: 0.03%</title></rect>
+    <rect x="461.6034" y="89" width="0.4533" height="21" fill="#df7900"><title>Haxe: 0.04%</title></rect>
+    <rect x="462.0507" y="89" width="0.1428" height="21" fill="#FBA63B"><title>Rhai: 0.01%</title></rect>
+    <rect x="462.1875" y="89" width="0.1323" height="21" fill="#f7ede0"><title>Opal: 0.01%</title></rect>
+    <rect x="462.3138" y="89" width="0.1902" height="21" fill="#f49a22"><title>GAMS: 0.02%</title></rect>
+    <rect x="462.4980" y="89" width="1.3111" height="21" fill="#b07219"><title>Java: 0.12%</title></rect>
+    <rect x="463.8031" y="89" width="0.3744" height="21" fill="#f69e1d"><title>SourcePawn: 0.03%</title></rect>
+    <rect x="464.1715" y="89" width="0.1849" height="21" fill="#FF9800"><title>Skript: 0.02%</title></rect>
+    <rect x="464.3504" y="89" width="0.3007" height="21" fill="#db901e"><title>Clarion: 0.03%</title></rect>
+    <rect x="464.6451" y="89" width="0.5428" height="21" fill="#fbb03b"><title>Motoko: 0.05%</title></rect>
+    <rect x="465.1819" y="89" width="0.2060" height="21" fill="#e38c00"><title>SQL: 0.02%</title></rect>
+    <rect x="465.3819" y="89" width="0.5375" height="21" fill="#e38c00"><title>SQLPL: 0.05%</title></rect>
+    <rect x="465.9134" y="89" width="0.1428" height="21" fill="#e38c00"><title>TSQL: 0.01%</title></rect>
+    <rect x="466.0502" y="89" width="0.4060" height="21" fill="#d0b68c"><title>Rocq Prover: 0.04%</title></rect>
+    <rect x="466.4502" y="89" width="3.0688" height="21" fill="#6E4C13"><title>Assembly: 0.29%</title></rect>
+    <rect x="469.5130" y="89" width="0.4112" height="21" fill="#FFC766"><title>GAML: 0.04%</title></rect>
+    <rect x="469.9182" y="89" width="0.5744" height="21" fill="#a78649"><title>EQ: 0.05%</title></rect>
+    <rect x="470.4866" y="89" width="0.2849" height="21" fill="#d38e0d"><title>Power Query: 0.03%</title></rect>
+    <rect x="470.7655" y="89" width="0.5533" height="21" fill="#fab738"><title>Oz: 0.05%</title></rect>
+    <rect x="471.3128" y="89" width="0.4902" height="21" fill="#cca760"><title>Dogescript: 0.05%</title></rect>
+    <rect x="471.7970" y="89" width="0.2691" height="21" fill="#dfa535"><title>Ceylon: 0.02%</title></rect>
+    <rect x="472.0601" y="89" width="0.3744" height="21" fill="#9d7424"><title>Hare: 0.03%</title></rect>
+    <rect x="472.4285" y="89" width="0.2849" height="21" fill="#ab8b4b"><title>Jai: 0.03%</title></rect>
+    <rect x="472.7074" y="89" width="0.2481" height="21" fill="#c1ac7f"><title>Glyph: 0.02%</title></rect>
+    <rect x="472.9495" y="89" width="0.1007" height="21" fill="#e4cc98"><title>Tcl: 0.01%</title></rect>
+    <rect x="473.0442" y="89" width="0.1218" height="21" fill="#fff3d7"><title>Fennel: 0.01%</title></rect>
+    <rect x="473.1600" y="89" width="0.5323" height="21" fill="#d5c397"><title>Whiley: 0.05%</title></rect>
+    <rect x="473.6862" y="89" width="0.3218" height="21" fill="#f0c040"><title>Smarty: 0.03%</title></rect>
+    <rect x="474.0020" y="89" width="0.1902" height="21" fill="#ffcc33"><title>Fluent: 0.02%</title></rect>
+    <rect x="474.1862" y="89" width="0.2270" height="21" fill="#cc9900"><title>LOLCODE: 0.02%</title></rect>
+    <rect x="474.4072" y="89" width="0.2060" height="21" fill="#F6B900"><title>Filebench WML: 0.02%</title></rect>
+    <rect x="474.6072" y="89" width="0.8006" height="21" fill="#fed659"><title>Q#: 0.08%</title></rect>
+    <rect x="475.4018" y="89" width="0.1113" height="21" fill="#ffc200"><title>Nim: 0.01%</title></rect>
+    <rect x="475.5071" y="89" width="0.3954" height="21" fill="#f8bd00"><title>Portugol: 0.04%</title></rect>
+    <rect x="475.8965" y="89" width="0.1218" height="21" fill="#46390b"><title>SuperCollider: 0.01%</title></rect>
+    <rect x="476.0123" y="89" width="0.2954" height="21" fill="#fdc700"><title>Scenic: 0.03%</title></rect>
+    <rect x="476.3017" y="89" width="0.1270" height="21" fill="#c7a938"><title>Mirah: 0.01%</title></rect>
+    <rect x="476.4227" y="89" width="0.3481" height="21" fill="#ffefaf"><title>HolyC: 0.03%</title></rect>
+    <rect x="476.7648" y="89" width="0.2744" height="21" fill="#fedf5b"><title>Cython: 0.03%</title></rect>
+    <rect x="477.0332" y="89" width="0.2007" height="21" fill="#F7E17C"><title>DAX: 0.02%</title></rect>
+    <rect x="477.2279" y="89" width="0.9322" height="21" fill="#f3ca0a"><title>Parrot: 0.09%</title></rect>
+    <rect x="478.1541" y="89" width="0.2481" height="21" fill="#e5cd45"><title>OpenSCAD: 0.02%</title></rect>
+    <rect x="478.3962" y="89" width="1.7005" height="21" fill="#fede06"><title>LabVIEW: 0.16%</title></rect>
+    <rect x="480.0907" y="89" width="0.3796" height="21" fill="#FBEE96"><title>DenizenScript: 0.04%</title></rect>
+    <rect x="480.4644" y="89" width="125.8547" height="21" fill="#f1e05a"><title>JavaScript: 11.92%</title></rect>
+    <rect x="606.3131" y="89" width="0.2428" height="21" fill="#FFEC25"><title>Dafny: 0.02%</title></rect>
+    <rect x="606.5499" y="89" width="1.3848" height="21" fill="#DBCA00"><title>Lex: 0.13%</title></rect>
+    <rect x="607.9287" y="89" width="0.3744" height="21" fill="#fffaa0"><title>Rascal: 0.03%</title></rect>
+    <rect x="608.2971" y="89" width="0.7954" height="21" fill="#FEFE00"><title>Isabelle: 0.07%</title></rect>
+    <rect x="609.0865" y="89" width="0.1270" height="21" fill="#ccce35"><title>E: 0.01%</title></rect>
+    <rect x="609.2075" y="89" width="0.2060" height="21" fill="#dce200"><title>HiveQL: 0.02%</title></rect>
+    <rect x="609.4075" y="89" width="0.2902" height="21" fill="#E3F171"><title>Pascal: 0.03%</title></rect>
+    <rect x="609.6917" y="89" width="0.1639" height="21" fill="#636746"><title>Factor: 0.01%</title></rect>
+    <rect x="609.8495" y="89" width="0.2323" height="21" fill="#b0b77e"><title>ooc: 0.02%</title></rect>
+    <rect x="610.0758" y="89" width="0.1165" height="21" fill="#c9df40"><title>Nu: 0.01%</title></rect>
+    <rect x="610.1864" y="89" width="0.2060" height="21" fill="#596706"><title>Smalltalk: 0.02%</title></rect>
+    <rect x="610.3863" y="89" width="0.2481" height="21" fill="#555e25"><title>ABAP CDS: 0.02%</title></rect>
+    <rect x="610.6284" y="89" width="0.3586" height="21" fill="#E6EFBB"><title>AMPL: 0.03%</title></rect>
+    <rect x="610.9810" y="89" width="0.4007" height="21" fill="#A9CC29"><title>Answer Set Programming: 0.04%</title></rect>
+    <rect x="611.3757" y="89" width="0.5428" height="21" fill="#DAE1C2"><title>SystemVerilog: 0.05%</title></rect>
+    <rect x="611.9125" y="89" width="0.5165" height="21" fill="#B0CE4E"><title>Component Pascal: 0.05%</title></rect>
+    <rect x="612.4229" y="89" width="0.1481" height="21" fill="#C1F12E"><title>Batchfile: 0.01%</title></rect>
+    <rect x="612.5650" y="89" width="0.4165" height="21" fill="#9CC134"><title>Augeas: 0.04%</title></rect>
+    <rect x="612.9755" y="89" width="0.2744" height="21" fill="#6f8042"><title>KakouneScript: 0.03%</title></rect>
+    <rect x="613.2439" y="89" width="0.1270" height="21" fill="#A0AA87"><title>TI Program: 0.01%</title></rect>
+    <rect x="613.3649" y="89" width="0.1797" height="21" fill="#99DA07"><title>XC: 0.02%</title></rect>
+    <rect x="613.5386" y="89" width="0.8691" height="21" fill="#aace60"><title>HLSL: 0.08%</title></rect>
+    <rect x="614.4017" y="89" width="0.4112" height="21" fill="#6E8B3D"><title>LLVM TableGen: 0.04%</title></rect>
+    <rect x="614.8069" y="89" width="0.5480" height="21" fill="#cce2aa"><title>OverpassQL: 0.05%</title></rect>
+    <rect x="615.3489" y="89" width="0.1323" height="21" fill="#8dc63f"><title>Chapel: 0.01%</title></rect>
+    <rect x="615.4752" y="89" width="0.2112" height="21" fill="#71b417"><title>Game Maker Language: 0.02%</title></rect>
+    <rect x="615.6805" y="89" width="0.7164" height="21" fill="#28430A"><title>KRL: 0.07%</title></rect>
+    <rect x="616.3909" y="89" width="0.9796" height="21" fill="#81bd41"><title>Xojo: 0.09%</title></rect>
+    <rect x="617.3645" y="89" width="1.0322" height="21" fill="#64C800"><title>Alloy: 0.10%</title></rect>
+    <rect x="618.3907" y="89" width="0.5270" height="21" fill="#51732F"><title>Cedar: 0.05%</title></rect>
+    <rect x="618.9117" y="89" width="0.1376" height="21" fill="#3f8000"><title>ChucK: 0.01%</title></rect>
+    <rect x="619.0432" y="89" width="0.1323" height="21" fill="#4E9906"><title>Nushell: 0.01%</title></rect>
+    <rect x="619.1695" y="89" width="0.2165" height="21" fill="#6b9543"><title>Pkl: 0.02%</title></rect>
+    <rect x="619.3800" y="89" width="0.1481" height="21" fill="#427819"><title>Makefile: 0.01%</title></rect>
+    <rect x="619.5221" y="89" width="0.1323" height="21" fill="#9ccc7c"><title>LilyPond: 0.01%</title></rect>
+    <rect x="619.6484" y="89" width="0.2323" height="21" fill="#5ce600"><title>OpenEdge ABL: 0.02%</title></rect>
+    <rect x="619.8747" y="89" width="122.9603" height="21" fill="#89e051"><title>Shell: 11.64%</title></rect>
+    <rect x="742.8290" y="89" width="0.5165" height="21" fill="#78b355"><title>OverPy: 0.05%</title></rect>
+    <rect x="743.3395" y="89" width="0.3954" height="21" fill="#44a51c"><title>QML: 0.04%</title></rect>
+    <rect x="743.7289" y="89" width="0.2007" height="21" fill="#28431f"><title>NCL: 0.02%</title></rect>
+    <rect x="743.9237" y="89" width="0.1165" height="21" fill="#82937f"><title>Gosu: 0.01%</title></rect>
+    <rect x="744.0342" y="89" width="0.8164" height="21" fill="#6bac65"><title>POV-Ray SDL: 0.08%</title></rect>
+    <rect x="744.8446" y="89" width="0.2428" height="21" fill="#2BDE21"><title>RPGLE: 0.02%</title></rect>
+    <rect x="745.0814" y="89" width="0.5954" height="21" fill="#C4FFC2"><title>Leo: 0.06%</title></rect>
+    <rect x="745.6708" y="89" width="0.1165" height="21" fill="#76d275"><title>Starlark: 0.01%</title></rect>
+    <rect x="745.7813" y="89" width="0.3270" height="21" fill="#a0e0a0"><title>OMNeT++ MSG: 0.03%</title></rect>
+    <rect x="746.1024" y="89" width="0.2481" height="21" fill="#B9D9B9"><title>KoLmafia ASH: 0.02%</title></rect>
+    <rect x="746.3444" y="89" width="0.4428" height="21" fill="#55BB55"><title>Elvish: 0.04%</title></rect>
+    <rect x="746.7812" y="89" width="0.4638" height="21" fill="#00A300"><title>CLIPS: 0.04%</title></rect>
+    <rect x="747.2391" y="89" width="0.2481" height="21" fill="#007800"><title>Meson: 0.02%</title></rect>
+    <rect x="747.4811" y="89" width="1.3953" height="21" fill="#4B6C4B"><title>Yacc: 0.13%</title></rect>
+    <rect x="748.8705" y="89" width="0.6322" height="21" fill="#2f632f"><title>FIRRTL: 0.06%</title></rect>
+    <rect x="749.4967" y="89" width="0.7428" height="21" fill="#3A4E3A"><title>Cuda: 0.07%</title></rect>
+    <rect x="750.2335" y="89" width="0.1060" height="21" fill="#000100"><title>Crystal: 0.01%</title></rect>
+    <rect x="750.3334" y="89" width="1.8058" height="21" fill="#185619"><title>LLVM: 0.17%</title></rect>
+    <rect x="752.1332" y="89" width="0.2428" height="21" fill="#1ac620"><title>ATS: 0.02%</title></rect>
+    <rect x="752.3701" y="89" width="0.1113" height="21" fill="#64b970"><title>sed: 0.01%</title></rect>
+    <rect x="752.4753" y="89" width="0.1113" height="21" fill="#009917"><title>Nit: 0.01%</title></rect>
+    <rect x="752.5806" y="89" width="0.4060" height="21" fill="#2ba84a"><title>HLASM: 0.04%</title></rect>
+    <rect x="752.9805" y="89" width="0.1113" height="21" fill="#5A8164"><title>APL: 0.01%</title></rect>
+    <rect x="753.0858" y="89" width="0.1376" height="21" fill="#15A13C"><title>Berry: 0.01%</title></rect>
+    <rect x="753.2173" y="89" width="0.2481" height="21" fill="#34EB6B"><title>AIDL: 0.02%</title></rect>
+    <rect x="753.4594" y="89" width="0.2902" height="21" fill="#00b841"><title>Qt Script: 0.03%</title></rect>
+    <rect x="753.7436" y="89" width="0.1060" height="21" fill="#199f4b"><title>Vim script: 0.01%</title></rect>
+    <rect x="753.8436" y="89" width="0.4165" height="21" fill="#27a357"><title>Veryl: 0.04%</title></rect>
+    <rect x="754.2540" y="89" width="0.3954" height="21" fill="#02b046"><title>Mint: 0.04%</title></rect>
+    <rect x="754.6435" y="89" width="0.0797" height="21" fill="#40d47e"><title>JSONiq: 0.01%</title></rect>
+    <rect x="754.7172" y="89" width="0.1849" height="21" fill="#007030"><title>Vim9 Script: 0.02%</title></rect>
+    <rect x="754.8961" y="89" width="0.1113" height="21" fill="#358a5b"><title>Rebol: 0.01%</title></rect>
+    <rect x="755.0013" y="89" width="0.3954" height="21" fill="#3d9970"><title>LSL: 0.04%</title></rect>
+    <rect x="755.3908" y="89" width="0.5165" height="21" fill="#02f88c"><title>Ada: 0.05%</title></rect>
+    <rect x="755.9012" y="89" width="0.3849" height="21" fill="#64E6AD"><title>Singularity: 0.04%</title></rect>
+    <rect x="756.2801" y="89" width="1.0217" height="21" fill="#21D789"><title>JetBrains MPS: 0.10%</title></rect>
+    <rect x="757.2958" y="89" width="0.1955" height="21" fill="#00F58C"><title>Sway: 0.02%</title></rect>
+    <rect x="757.4853" y="89" width="1.0796" height="21" fill="#00ef8b"><title>Cadence: 0.10%</title></rect>
+    <rect x="758.5588" y="89" width="0.2323" height="21" fill="#00b171"><title>hoon: 0.02%</title></rect>
+    <rect x="758.7851" y="89" width="0.1218" height="21" fill="#3fb68b"><title>Common Lisp: 0.01%</title></rect>
+    <rect x="758.9009" y="89" width="0.1218" height="21" fill="#00FFAE"><title>BlitzBasic: 0.01%</title></rect>
+    <rect x="759.0167" y="89" width="0.5428" height="21" fill="#22a079"><title>Xmake: 0.05%</title></rect>
+    <rect x="759.5534" y="89" width="0.2481" height="21" fill="#2c6353"><title>Visual Basic 6.0: 0.02%</title></rect>
+    <rect x="759.7955" y="89" width="0.3902" height="21" fill="#226c57"><title>Gno: 0.04%</title></rect>
+    <rect x="760.1797" y="89" width="0.3060" height="21" fill="#447265"><title>DM: 0.03%</title></rect>
+    <rect x="760.4796" y="89" width="0.1428" height="21" fill="#499886"><title>LiveScript: 0.01%</title></rect>
+    <rect x="760.6165" y="89" width="0.4112" height="21" fill="#0DC09D"><title>Nextflow: 0.04%</title></rect>
+    <rect x="761.0217" y="89" width="0.2533" height="21" fill="#4E8D83"><title>SIP: 0.02%</title></rect>
+    <rect x="761.2690" y="89" width="0.3481" height="21" fill="#57bcad"><title>Salt: 0.03%</title></rect>
+    <rect x="761.6111" y="89" width="0.1270" height="21" fill="#2b7067"><title>BQN: 0.01%</title></rect>
+    <rect x="761.7321" y="89" width="0.3375" height="21" fill="#40E0D0"><title>Goose: 0.03%</title></rect>
+    <rect x="762.0637" y="89" width="0.4533" height="21" fill="#0d665e"><title>ZAP: 0.04%</title></rect>
+    <rect x="762.5110" y="89" width="0.3428" height="21" fill="#00c0b5"><title>RobotFramework: 0.03%</title></rect>
+    <rect x="762.8478" y="89" width="0.5428" height="21" fill="#2c8c87"><title>Langium: 0.05%</title></rect>
+    <rect x="763.3846" y="89" width="0.1902" height="21" fill="#00B4AB"><title>Dart: 0.02%</title></rect>
+    <rect x="763.5688" y="89" width="0.1534" height="21" fill="#16cec6"><title>Imba: 0.01%</title></rect>
+    <rect x="763.7161" y="89" width="0.1323" height="21" fill="#d8ffff"><title>Macaulay2: 0.01%</title></rect>
+    <rect x="763.8424" y="89" width="0.1586" height="21" fill="#15dcdc"><title>VBScript: 0.01%</title></rect>
+    <rect x="763.9950" y="89" width="0.1586" height="21" fill="#00C0C0"><title>CLLE: 0.01%</title></rect>
+    <rect x="764.1477" y="89" width="1.3111" height="21" fill="#00a6a6"><title>MAXScript: 0.12%</title></rect>
+    <rect x="765.4528" y="89" width="0.1218" height="21" fill="#008080"><title>QuickBASIC: 0.01%</title></rect>
+    <rect x="765.5685" y="89" width="0.1691" height="21" fill="#101F1F"><title>AppleScript: 0.02%</title></rect>
+    <rect x="765.7317" y="89" width="0.8059" height="21" fill="#42f1f4"><title>WDL: 0.08%</title></rect>
+    <rect x="766.5316" y="89" width="0.3323" height="21" fill="#00868B"><title>Cangjie: 0.03%</title></rect>
+    <rect x="766.8579" y="89" width="0.3165" height="21" fill="#00B1BC"><title>Teal: 0.03%</title></rect>
+    <rect x="767.1684" y="89" width="0.2954" height="21" fill="#1fbec9"><title>Slang: 0.03%</title></rect>
+    <rect x="767.4578" y="89" width="0.3481" height="21" fill="#2af0ff"><title>Earthly: 0.03%</title></rect>
+    <rect x="767.7999" y="89" width="0.1586" height="21" fill="#7ABABF"><title>KCL: 0.01%</title></rect>
+    <rect x="767.9525" y="89" width="0.1534" height="21" fill="#00BCD1"><title>ZenScript: 0.01%</title></rect>
+    <rect x="768.0998" y="89" width="0.2586" height="21" fill="#00e4ff"><title>B4X: 0.02%</title></rect>
+    <rect x="768.3524" y="89" width="0.6796" height="21" fill="#118f9e"><title>Zephir: 0.06%</title></rect>
+    <rect x="769.0260" y="89" width="0.2428" height="21" fill="#239dad"><title>Typst: 0.02%</title></rect>
+    <rect x="769.2629" y="89" width="0.2691" height="21" fill="#36adbd"><title>Untyped Plutus Core: 0.02%</title></rect>
+    <rect x="769.5260" y="89" width="0.2112" height="21" fill="#7fa2a7"><title>Propeller Spin: 0.02%</title></rect>
+    <rect x="769.7312" y="89" width="0.1218" height="21" fill="#078193"><title>Ioke: 0.01%</title></rect>
+    <rect x="769.8470" y="89" width="0.1534" height="21" fill="#00b8d4"><title>ucode: 0.01%</title></rect>
+    <rect x="769.9943" y="89" width="0.5849" height="21" fill="#5EC8DB"><title>MLIR: 0.05%</title></rect>
+    <rect x="770.5732" y="89" width="0.5428" height="21" fill="#3AA2B5"><title>AL: 0.05%</title></rect>
+    <rect x="771.1100" y="89" width="0.6375" height="21" fill="#00bce4"><title>BitBake: 0.06%</title></rect>
+    <rect x="771.7415" y="89" width="0.1586" height="21" fill="#9EEDFF"><title>J: 0.01%</title></rect>
+    <rect x="771.8941" y="89" width="0.1323" height="21" fill="#0886a5"><title>Janet: 0.01%</title></rect>
+    <rect x="772.0204" y="89" width="0.3902" height="21" fill="#00ADD8"><title>Go: 0.04%</title></rect>
+    <rect x="772.4046" y="89" width="0.3849" height="21" fill="#66AABB"><title>BrighterScript: 0.04%</title></rect>
+    <rect x="772.7835" y="89" width="0.6059" height="21" fill="#148AA8"><title>VCL: 0.06%</title></rect>
+    <rect x="773.3834" y="89" width="0.2744" height="21" fill="#00cafe"><title>Frege: 0.03%</title></rect>
+    <rect x="773.6518" y="89" width="0.3060" height="21" fill="#60B5CC"><title>Elm: 0.03%</title></rect>
+    <rect x="773.9518" y="89" width="0.1376" height="21" fill="#0298c3"><title>Perl: 0.01%</title></rect>
+    <rect x="774.0834" y="89" width="0.1902" height="21" fill="#34c0eb"><title>Cypher: 0.02%</title></rect>
+    <rect x="774.2675" y="89" width="0.2481" height="21" fill="#C7D7DC"><title>AngelScript: 0.02%</title></rect>
+    <rect x="774.5096" y="89" width="0.4744" height="21" fill="#08607c"><title>OMNeT++ NED: 0.04%</title></rect>
+    <rect x="774.9780" y="89" width="0.5691" height="21" fill="#1797c0"><title>Apex: 0.05%</title></rect>
+    <rect x="775.5411" y="89" width="0.3639" height="21" fill="#384d54"><title>Dockerfile: 0.03%</title></rect>
+    <rect x="775.8989" y="89" width="0.2007" height="21" fill="#384d54"><title>Just: 0.02%</title></rect>
+    <rect x="776.0936" y="89" width="0.2639" height="21" fill="#2DC1F7"><title>lsFusion: 0.02%</title></rect>
+    <rect x="776.3515" y="89" width="0.2691" height="21" fill="#4298b8"><title>Groovy: 0.02%</title></rect>
+    <rect x="776.6146" y="89" width="0.4428" height="21" fill="#06a9e6"><title>MiniZinc: 0.04%</title></rect>
+    <rect x="777.0514" y="89" width="0.2533" height="21" fill="#7d9199"><title>Open Policy Agent: 0.02%</title></rect>
+    <rect x="777.2988" y="89" width="1.1164" height="21" fill="#315665"><title>Agda: 0.11%</title></rect>
+    <rect x="778.4092" y="89" width="0.2586" height="21" fill="#003a52"><title>DataWeave: 0.02%</title></rect>
+    <rect x="778.6618" y="89" width="0.1270" height="21" fill="#0579aa"><title>Self: 0.01%</title></rect>
+    <rect x="778.7828" y="89" width="0.4270" height="21" fill="#0092d1"><title>CAP CDS: 0.04%</title></rect>
+    <rect x="779.2038" y="89" width="0.2270" height="21" fill="#215166"><title>Koka: 0.02%</title></rect>
+    <rect x="779.4248" y="89" width="0.1849" height="21" fill="#519aba"><title>Bicep: 0.02%</title></rect>
+    <rect x="779.6038" y="89" width="0.2954" height="21" fill="#0096D8"><title>Processing: 0.03%</title></rect>
+    <rect x="779.8932" y="89" width="0.3165" height="21" fill="#259dd5"><title>Sail: 0.03%</title></rect>
+    <rect x="780.2037" y="89" width="0.5849" height="21" fill="#4d6977"><title>Eiffel: 0.05%</title></rect>
+    <rect x="780.7826" y="89" width="0.3902" height="21" fill="#006091"><title>CQL: 0.04%</title></rect>
+    <rect x="781.1668" y="89" width="0.1270" height="21" fill="#00476d"><title>Maple: 0.01%</title></rect>
+    <rect x="781.2878" y="89" width="0.7428" height="21" fill="#0178b8"><title>TXL: 0.07%</title></rect>
+    <rect x="782.0245" y="89" width="0.5428" height="21" fill="#4195c5"><title>KFramework: 0.05%</title></rect>
+    <rect x="782.5613" y="89" width="0.1165" height="21" fill="#00A2FF"><title>Luau: 0.01%</title></rect>
+    <rect x="782.6718" y="89" width="0.4007" height="21" fill="#0391e3"><title>WESL: 0.04%</title></rect>
+    <rect x="783.0665" y="89" width="0.2797" height="21" fill="#3F85AF"><title>Clean: 0.03%</title></rect>
+    <rect x="783.3402" y="89" width="0.1376" height="21" fill="#41adf0"><title>KerboScript: 0.01%</title></rect>
+    <rect x="783.4718" y="89" width="0.3744" height="21" fill="#0aa0ff"><title>NetLinx: 0.03%</title></rect>
+    <rect x="783.8401" y="89" width="1.3532" height="21" fill="#5686a5"><title>GLSL: 0.13%</title></rect>
+    <rect x="785.1873" y="89" width="0.2639" height="21" fill="#62A8D6"><title>MQL4: 0.02%</title></rect>
+    <rect x="785.4452" y="89" width="0.1218" height="21" fill="#7b9db4"><title>Fancy: 0.01%</title></rect>
+    <rect x="785.5610" y="89" width="0.4796" height="21" fill="#48b5ff"><title>Tact: 0.04%</title></rect>
+    <rect x="786.0346" y="89" width="0.1428" height="21" fill="#244963"><title>mupad: 0.01%</title></rect>
+    <rect x="786.1714" y="89" width="0.1586" height="21" fill="#234d6b"><title>PEG.js: 0.01%</title></rect>
+    <rect x="786.3241" y="89" width="0.1323" height="21" fill="#1a5f91"><title>Stata: 0.01%</title></rect>
+    <rect x="786.4504" y="89" width="0.3060" height="21" fill="#005390"><title>Pike: 0.03%</title></rect>
+    <rect x="786.7503" y="89" width="0.4638" height="21" fill="#478CBF"><title>GDShader: 0.04%</title></rect>
+    <rect x="787.2082" y="89" width="0.3112" height="21" fill="#0068B5"><title>Device Modeling Language: 0.03%</title></rect>
+    <rect x="787.5134" y="89" width="0.2376" height="21" fill="#30A1F5"><title>Tolk: 0.02%</title></rect>
+    <rect x="787.7449" y="89" width="0.1428" height="21" fill="#31A7FF"><title>EdgeQL: 0.01%</title></rect>
+    <rect x="787.8818" y="89" width="0.5270" height="21" fill="#88ccff"><title>FLUX: 0.05%</title></rect>
+    <rect x="788.4028" y="89" width="0.1113" height="21" fill="#6594b9"><title>AutoHotkey: 0.01%</title></rect>
+    <rect x="788.5080" y="89" width="0.3060" height="21" fill="#336790"><title>PLpgSQL: 0.03%</title></rect>
+    <rect x="788.8080" y="89" width="0.1270" height="21" fill="#198CE7"><title>R: 0.01%</title></rect>
+    <rect x="788.9290" y="89" width="0.3060" height="21" fill="#94B0C7"><title>nesC: 0.03%</title></rect>
+    <rect x="789.2290" y="89" width="1.2953" height="21" fill="#3572A5"><title>Python: 0.12%</title></rect>
+    <rect x="790.5183" y="89" width="0.2849" height="21" fill="#355570"><title>GDScript: 0.03%</title></rect>
+    <rect x="790.7972" y="89" width="0.4796" height="21" fill="#1a5e9a"><title>WGSL: 0.04%</title></rect>
+    <rect x="791.2709" y="89" width="0.1744" height="21" fill="#0064bd"><title>Jsonnet: 0.02%</title></rect>
+    <rect x="791.4393" y="89" width="0.2218" height="21" fill="#2C97FA"><title>RAScript: 0.02%</title></rect>
+    <rect x="791.6550" y="89" width="0.2797" height="21" fill="#0c5ba5"><title>LiveCode Script: 0.03%</title></rect>
+    <rect x="791.9287" y="89" width="0.6428" height="21" fill="#8aa8c5"><title>B (Formal Method): 0.06%</title></rect>
+    <rect x="792.5654" y="89" width="0.5007" height="21" fill="#0080ff"><title>ArkTS: 0.05%</title></rect>
+    <rect x="793.0601" y="89" width="0.4375" height="21" fill="#60AFFE"><title>Odin: 0.04%</title></rect>
+    <rect x="793.4917" y="89" width="0.3744" height="21" fill="#00356B"><title>NMODL: 0.03%</title></rect>
+    <rect x="793.8600" y="89" width="0.1376" height="21" fill="#007eff"><title>Slash: 0.01%</title></rect>
+    <rect x="793.9916" y="89" width="0.4060" height="21" fill="#2b6cb0"><title>MetaPost: 0.04%</title></rect>
+    <rect x="794.3916" y="89" width="0.2691" height="21" fill="#87AED7"><title>NewLisp: 0.02%</title></rect>
+    <rect x="794.6547" y="89" width="0.1376" height="21" fill="#004289"><title>4D: 0.01%</title></rect>
+    <rect x="794.7862" y="89" width="0.1270" height="21" fill="#4f87c4"><title>V: 0.01%</title></rect>
+    <rect x="794.9073" y="89" width="120.3290" height="21" fill="#3178c6"><title>TypeScript: 11.39%</title></rect>
+    <rect x="915.2303" y="89" width="0.4954" height="21" fill="#222c37"><title>ShaderLab: 0.05%</title></rect>
+    <rect x="915.7197" y="89" width="0.2533" height="21" fill="#7e858d"><title>Mako: 0.02%</title></rect>
+    <rect x="915.9671" y="89" width="0.2060" height="21" fill="#1C3552"><title>AutoIt: 0.02%</title></rect>
+    <rect x="916.1671" y="89" width="0.3060" height="21" fill="#B9D9FF"><title>AGS Script: 0.03%</title></rect>
+    <rect x="916.4670" y="89" width="0.2744" height="21" fill="#0050b2"><title>FreeMarker: 0.03%</title></rect>
+    <rect x="916.7354" y="89" width="0.2744" height="21" fill="#2D68B1"><title>ISPC: 0.03%</title></rect>
+    <rect x="917.0038" y="89" width="0.6270" height="21" fill="#10253f"><title>Modula-2: 0.06%</title></rect>
+    <rect x="917.6248" y="89" width="0.1113" height="21" fill="#004499"><title>BBC BASIC: 0.01%</title></rect>
+    <rect x="917.7300" y="89" width="0.1165" height="21" fill="#295b9a"><title>Logtalk: 0.01%</title></rect>
+    <rect x="917.8406" y="89" width="0.4323" height="21" fill="#244776"><title>CoffeeScript: 0.04%</title></rect>
+    <rect x="918.2668" y="89" width="0.4112" height="21" fill="#14253c"><title>Fantom: 0.04%</title></rect>
+    <rect x="918.6720" y="89" width="0.1218" height="21" fill="#7790B2"><title>Hy: 0.01%</title></rect>
+    <rect x="918.7878" y="89" width="0.6796" height="21" fill="#0e74ff"><title>LigoLANG: 0.06%</title></rect>
+    <rect x="919.4614" y="89" width="0.0797" height="21" fill="#012456"><title>PowerShell: 0.01%</title></rect>
+    <rect x="919.5351" y="89" width="0.2639" height="21" fill="#4A76B8"><title>MQL5: 0.02%</title></rect>
+    <rect x="919.7930" y="89" width="0.5744" height="21" fill="#438eff"><title>Objective-C: 0.05%</title></rect>
+    <rect x="920.3613" y="89" width="0.5375" height="21" fill="#003fa2"><title>Slice: 0.05%</title></rect>
+    <rect x="920.8928" y="89" width="0.2797" height="21" fill="#9DC3FF"><title>ANTLR: 0.03%</title></rect>
+    <rect x="921.1665" y="89" width="0.2376" height="21" fill="#0e60e3"><title>Harbour: 0.02%</title></rect>
+    <rect x="921.3980" y="89" width="1.1585" height="21" fill="#12223c"><title>Bluespec: 0.11%</title></rect>
+    <rect x="922.5505" y="89" width="0.4796" height="21" fill="#2a5db0"><title>EasyCrypt: 0.04%</title></rect>
+    <rect x="923.0242" y="89" width="0.4586" height="21" fill="#518ef8"><title>Verse: 0.04%</title></rect>
+    <rect x="923.4768" y="89" width="0.4217" height="21" fill="#0f62fe"><title>PL/I: 0.04%</title></rect>
+    <rect x="923.8925" y="89" width="0.2533" height="21" fill="#5a6986"><title>PureBasic: 0.02%</title></rect>
+    <rect x="924.1398" y="89" width="0.1428" height="21" fill="#5886E1"><title>CUE: 0.01%</title></rect>
+    <rect x="924.2767" y="89" width="0.6007" height="21" fill="#264b99"><title>Inno Setup: 0.06%</title></rect>
+    <rect x="924.8713" y="89" width="0.3954" height="21" fill="#3d6ac9"><title>Lean: 0.04%</title></rect>
+    <rect x="925.2608" y="89" width="0.4638" height="21" fill="#2563eb"><title>C3: 0.04%</title></rect>
+    <rect x="925.7186" y="89" width="0.3533" height="21" fill="#1D222D"><title>PureScript: 0.03%</title></rect>
+    <rect x="926.0659" y="89" width="0.0797" height="21" fill="#0040cd"><title>q: 0.01%</title></rect>
+    <rect x="926.1396" y="89" width="0.1428" height="21" fill="#1d2c4e"><title>Nasal: 0.01%</title></rect>
+    <rect x="926.2764" y="89" width="0.4902" height="21" fill="#3a6be0"><title>ImHex Pattern Language: 0.05%</title></rect>
+    <rect x="926.7606" y="89" width="0.1481" height="21" fill="#3c5caa"><title>Racket: 0.01%</title></rect>
+    <rect x="926.9027" y="89" width="2.0584" height="21" fill="#04133b"><title>WebAssembly: 0.19%</title></rect>
+    <rect x="928.9551" y="89" width="0.1376" height="21" fill="#285EEF"><title>Xonsh: 0.01%</title></rect>
+    <rect x="929.0866" y="89" width="0.7638" height="21" fill="#0530ad"><title>Mathematical Programming System: 0.07%</title></rect>
+    <rect x="929.8444" y="89" width="0.1007" height="21" fill="#2D54CB"><title>Ring: 0.01%</title></rect>
+    <rect x="929.9392" y="89" width="0.4691" height="21" fill="#3d6bfc"><title>Compact: 0.04%</title></rect>
+    <rect x="930.4023" y="89" width="0.6480" height="21" fill="#154BF9"><title>Aleo: 0.06%</title></rect>
+    <rect x="931.0443" y="89" width="0.6586" height="21" fill="#111522"><title>NWScript: 0.06%</title></rect>
+    <rect x="931.6969" y="89" width="0.1849" height="21" fill="#1e4aec"><title>Scheme: 0.02%</title></rect>
+    <rect x="931.8758" y="89" width="0.4217" height="21" fill="#747faa"><title>NetLinx+ERB: 0.04%</title></rect>
+    <rect x="932.2915" y="89" width="0.1481" height="21" fill="#4F5D95"><title>PHP: 0.01%</title></rect>
+    <rect x="932.4336" y="89" width="0.6533" height="21" fill="#4B6BEF"><title>X10: 0.06%</title></rect>
+    <rect x="933.0809" y="89" width="0.2270" height="21" fill="#3d57c3"><title>mIRC Script: 0.02%</title></rect>
+    <rect x="933.3019" y="89" width="0.1428" height="21" fill="#99AAFF"><title>ImageJ Macro: 0.01%</title></rect>
+    <rect x="933.4388" y="89" width="0.4586" height="21" fill="#223388"><title>Modula-3: 0.04%</title></rect>
+    <rect x="933.8914" y="89" width="0.9585" height="21" fill="#adb2cb"><title>VHDL: 0.09%</title></rect>
+    <rect x="934.8439" y="89" width="0.3375" height="21" fill="#3F51B5"><title>SysML: 0.03%</title></rect>
+    <rect x="935.1754" y="89" width="0.3323" height="21" fill="#5C6BC0"><title>KerML: 0.03%</title></rect>
+    <rect x="935.5017" y="89" width="0.1428" height="21" fill="#7582D1"><title>wisp: 0.01%</title></rect>
+    <rect x="935.6385" y="89" width="0.5270" height="21" fill="#cdd0e3"><title>Oxygene: 0.05%</title></rect>
+    <rect x="936.1595" y="89" width="0.1744" height="21" fill="#c2c9fb"><title>Toit: 0.02%</title></rect>
+    <rect x="936.3279" y="89" width="0.1428" height="21" fill="#6067af"><title>PicoLisp: 0.01%</title></rect>
+    <rect x="936.4647" y="89" width="0.4638" height="21" fill="#424893"><title>ObjectScript: 0.04%</title></rect>
+    <rect x="936.9226" y="89" width="0.5165" height="21" fill="#b2b7f8"><title>Verilog: 0.05%</title></rect>
+    <rect x="937.4330" y="89" width="0.2849" height="21" fill="#0009b5"><title>Clue: 0.03%</title></rect>
+    <rect x="937.7120" y="89" width="0.1218" height="21" fill="#141AC9"><title>FreeBASIC: 0.01%</title></rect>
+    <rect x="937.8277" y="89" width="0.5165" height="21" fill="#24255d"><title>Xtend: 0.05%</title></rect>
+    <rect x="938.3382" y="89" width="0.1323" height="21" fill="#ccccff"><title>Cirru: 0.01%</title></rect>
+    <rect x="938.4645" y="89" width="0.2481" height="21" fill="#7e7eff"><title>Nix: 0.02%</title></rect>
+    <rect x="938.7066" y="89" width="0.1060" height="21" fill="#0000fb"><title>Raku: 0.01%</title></rect>
+    <rect x="938.8066" y="89" width="0.3270" height="21" fill="#ccccee"><title>UrWeb: 0.03%</title></rect>
+    <rect x="939.1276" y="89" width="0.1428" height="21" fill="#0000cc"><title>GAP: 0.01%</title></rect>
+    <rect x="939.2644" y="89" width="0.3796" height="21" fill="#0000cc"><title>IGOR Pro: 0.04%</title></rect>
+    <rect x="939.6381" y="89" width="0.1113" height="21" fill="#000080"><title>Lua: 0.01%</title></rect>
+    <rect x="939.7433" y="89" width="0.5480" height="21" fill="#00007a"><title>CWeb: 0.05%</title></rect>
+    <rect x="940.2854" y="89" width="0.1165" height="21" fill="#00004c"><title>Terra: 0.01%</title></rect>
+    <rect x="940.3959" y="89" width="1.0006" height="21" fill="#6866fb"><title>Objective-C++: 0.09%</title></rect>
+    <rect x="941.3905" y="89" width="0.5480" height="21" fill="#3d3c6e"><title>Nemerle: 0.05%</title></rect>
+    <rect x="941.9325" y="89" width="0.1323" height="21" fill="#615f8b"><title>Grace: 0.01%</title></rect>
+    <rect x="942.0588" y="89" width="0.7849" height="21" fill="#0d00ff"><title>PDDL: 0.07%</title></rect>
+    <rect x="942.8377" y="89" width="0.1639" height="21" fill="#302B6D"><title>Puppet: 0.01%</title></rect>
+    <rect x="942.9956" y="89" width="0.5638" height="21" fill="#5546ff"><title>Clarity: 0.05%</title></rect>
+    <rect x="943.5534" y="89" width="0.1323" height="21" fill="#4B4A56"><title>MiniScript: 0.01%</title></rect>
+    <rect x="943.6797" y="89" width="0.5217" height="21" fill="#140f46"><title>CodeQL: 0.05%</title></rect>
+    <rect x="944.1954" y="89" width="0.5901" height="21" fill="#4d41b1"><title>Fortran: 0.06%</title></rect>
+    <rect x="944.7796" y="89" width="0.2428" height="21" fill="#6a5acd"><title>MeTTa: 0.02%</title></rect>
+    <rect x="945.0164" y="89" width="0.2112" height="21" fill="#8b83b5"><title>Bend: 0.02%</title></rect>
+    <rect x="945.2216" y="89" width="0.2954" height="21" fill="#867db1"><title>VBA: 0.03%</title></rect>
+    <rect x="945.5111" y="89" width="0.0902" height="21" fill="#5232e7"><title>XQuery: 0.01%</title></rect>
+    <rect x="945.5953" y="89" width="0.1639" height="21" fill="#cabbff"><title>Omgrofl: 0.01%</title></rect>
+    <rect x="945.7531" y="89" width="0.5638" height="21" fill="#7355dd"><title>C#: 0.05%</title></rect>
+    <rect x="946.3110" y="89" width="0.3639" height="21" fill="#6a40fd"><title>Classic ASP: 0.03%</title></rect>
+    <rect x="946.6688" y="89" width="1.0059" height="21" fill="#512BD4"><title>IL Assembly: 0.09%</title></rect>
+    <rect x="947.6687" y="89" width="0.1744" height="21" fill="#3B2F63"><title>Procfile: 0.02%</title></rect>
+    <rect x="947.8371" y="89" width="0.9901" height="21" fill="#5e5086"><title>Haskell: 0.09%</title></rect>
+    <rect x="948.8212" y="89" width="0.1428" height="21" fill="#6C5D95"><title>AviSynth: 0.01%</title></rect>
+    <rect x="948.9580" y="89" width="0.6480" height="21" fill="#7055b5"><title>P4: 0.06%</title></rect>
+    <rect x="949.6001" y="89" width="0.2165" height="21" fill="#A97BFF"><title>Kotlin: 0.02%</title></rect>
+    <rect x="949.8106" y="89" width="0.1586" height="21" fill="#ae81ff"><title>Polar: 0.01%</title></rect>
+    <rect x="949.9632" y="89" width="0.8901" height="21" fill="#7c38f5"><title>Roc: 0.08%</title></rect>
+    <rect x="950.8473" y="89" width="0.2954" height="21" fill="#640ff8"><title>Aiken: 0.03%</title></rect>
+    <rect x="951.1367" y="89" width="0.2639" height="21" fill="#2f1f49"><title>Noir: 0.02%</title></rect>
+    <rect x="951.3946" y="89" width="0.3954" height="21" fill="#9d6ce5"><title>Quint: 0.04%</title></rect>
+    <rect x="951.7840" y="89" width="0.4007" height="21" fill="#AA70FF"><title>OpenQASM: 0.04%</title></rect>
+    <rect x="952.1787" y="89" width="0.1323" height="21" fill="#814CCC"><title>1C Enterprise: 0.01%</title></rect>
+    <rect x="952.3050" y="89" width="0.4007" height="21" fill="#4A3665"><title>TypeSpec: 0.04%</title></rect>
+    <rect x="952.6997" y="89" width="0.3112" height="21" fill="#6f00ff"><title>TSRX: 0.03%</title></rect>
+    <rect x="953.0049" y="89" width="0.2376" height="21" fill="#63408e"><title>Genero 4gl: 0.02%</title></rect>
+    <rect x="953.2365" y="89" width="0.2586" height="21" fill="#a56de2"><title>Vala: 0.02%</title></rect>
+    <rect x="953.4891" y="89" width="0.2586" height="21" fill="#844FBA"><title>HCL: 0.02%</title></rect>
+    <rect x="953.7417" y="89" width="0.4744" height="21" fill="#9F4CF2"><title>Vyper: 0.04%</title></rect>
+    <rect x="954.2101" y="89" width="0.4533" height="21" fill="#6600cc"><title>Papyrus: 0.04%</title></rect>
+    <rect x="954.6574" y="89" width="0.1797" height="21" fill="#663399"><title>CSS: 0.02%</title></rect>
+    <rect x="954.8311" y="89" width="0.2428" height="21" fill="#E0C3FC"><title>Nickel: 0.02%</title></rect>
+    <rect x="955.0679" y="89" width="0.1955" height="21" fill="#a855f7"><title>BAML: 0.02%</title></rect>
+    <rect x="955.2573" y="89" width="0.1113" height="21" fill="#4a137a"><title>Move: 0.01%</title></rect>
+    <rect x="955.3626" y="89" width="0.2533" height="21" fill="#662D91"><title>Brightscript: 0.02%</title></rect>
+    <rect x="955.6099" y="89" width="0.1270" height="21" fill="#8847B9"><title>Elixir: 0.01%</title></rect>
+    <rect x="955.7310" y="89" width="0.1165" height="21" fill="#c87dff"><title>Uiua: 0.01%</title></rect>
+    <rect x="955.8415" y="89" width="0.6375" height="21" fill="#8f14e9"><title>Metal: 0.06%</title></rect>
+    <rect x="956.4730" y="89" width="0.3112" height="21" fill="#9400ff"><title>ASP.NET: 0.03%</title></rect>
+    <rect x="956.7782" y="89" width="0.0902" height="21" fill="#dfafff"><title>Dhall: 0.01%</title></rect>
+    <rect x="956.8624" y="89" width="0.1060" height="21" fill="#120F14"><title>Shen: 0.01%</title></rect>
+    <rect x="956.9624" y="89" width="0.1113" height="21" fill="#aa2afe"><title>Arc: 0.01%</title></rect>
+    <rect x="957.0676" y="89" width="0.5007" height="21" fill="#945db7"><title>Visual Basic .NET: 0.05%</title></rect>
+    <rect x="957.5623" y="89" width="0.3218" height="21" fill="#4b0079"><title>TLA: 0.03%</title></rect>
+    <rect x="957.8781" y="89" width="0.1218" height="21" fill="#b845fc"><title>F#: 0.01%</title></rect>
+    <rect x="957.9939" y="89" width="0.1113" height="21" fill="#D08CF2"><title>G-code: 0.01%</title></rect>
+    <rect x="958.0991" y="89" width="0.6217" height="21" fill="#9933cc"><title>Uno: 0.06%</title></rect>
+    <rect x="958.7148" y="89" width="0.4954" height="21" fill="#652B81"><title>LookML: 0.05%</title></rect>
+    <rect x="959.2042" y="89" width="85.1383" height="21" fill="#a270ba"><title>Julia: 8.06%</title></rect>
+    <rect x="1044.3366" y="89" width="0.2376" height="21" fill="#8027a3"><title>Lambdapi: 0.02%</title></rect>
+    <rect x="1044.5681" y="89" width="0.1323" height="21" fill="#c065db"><title>Emacs Lisp: 0.01%</title></rect>
+    <rect x="1044.6944" y="89" width="0.2481" height="21" fill="#6c616e"><title>Dylan: 0.02%</title></rect>
+    <rect x="1044.9365" y="89" width="0.6638" height="21" fill="#5B2063"><title>Gherkin: 0.06%</title></rect>
+    <rect x="1045.5943" y="89" width="0.5638" height="21" fill="#2F2530"><title>Brainfuck: 0.05%</title></rect>
+    <rect x="1046.1522" y="89" width="0.3691" height="21" fill="#dc75e5"><title>ZIL: 0.03%</title></rect>
+    <rect x="1046.5153" y="89" width="0.1849" height="21" fill="#a957b0"><title>AspectJ: 0.02%</title></rect>
+    <rect x="1046.6942" y="89" width="0.3428" height="21" fill="#f0a9f0"><title>Gnuplot: 0.03%</title></rect>
+    <rect x="1047.0310" y="89" width="1.2006" height="21" fill="#EB8CEB"><title>XSLT: 0.11%</title></rect>
+    <rect x="1048.2256" y="89" width="0.3428" height="21" fill="#4F3A4F"><title>HIP: 0.03%</title></rect>
+    <rect x="1048.5624" y="89" width="0.1007" height="21" fill="#403a40"><title>xBase: 0.01%</title></rect>
+    <rect x="1048.6571" y="89" width="0.2007" height="21" fill="#8f0f8d"><title>PowerBuilder: 0.02%</title></rect>
+    <rect x="1048.8519" y="89" width="0.8375" height="21" fill="#ed2cd6"><title>ColdFusion: 0.08%</title></rect>
+    <rect x="1049.6833" y="89" width="0.3533" height="21" fill="#843179"><title>Jolie: 0.03%</title></rect>
+    <rect x="1050.0307" y="89" width="0.3375" height="21" fill="#ffaff3"><title>Gleam: 0.03%</title></rect>
+    <rect x="1050.3622" y="89" width="0.1323" height="21" fill="#a9188d"><title>Io: 0.01%</title></rect>
+    <rect x="1050.4885" y="89" width="0.4375" height="21" fill="#c80fa0"><title>Boogie: 0.04%</title></rect>
+    <rect x="1050.9200" y="89" width="0.1744" height="21" fill="#c30e9b"><title>Awk: 0.02%</title></rect>
+    <rect x="1051.0884" y="89" width="0.2428" height="21" fill="#B83998"><title>Erlang: 0.02%</title></rect>
+    <rect x="1051.3253" y="89" width="0.1744" height="21" fill="#531242"><title>Curry: 0.02%</title></rect>
+    <rect x="1051.4937" y="89" width="0.1481" height="21" fill="#8a1267"><title>ECL: 0.01%</title></rect>
+    <rect x="1051.6357" y="89" width="0.2481" height="21" fill="#cc0088"><title>Rouge: 0.02%</title></rect>
+    <rect x="1051.8778" y="89" width="0.1376" height="21" fill="#990066"><title>Liquidsoap: 0.01%</title></rect>
+    <rect x="1052.0094" y="89" width="0.1428" height="21" fill="#ff00a0"><title>SurrealQL: 0.01%</title></rect>
+    <rect x="1052.1462" y="89" width="0.2218" height="21" fill="#b92381"><title>MoonBit: 0.02%</title></rect>
+    <rect x="1052.3620" y="89" width="0.1639" height="21" fill="#d80074"><title>PogoScript: 0.01%</title></rect>
+    <rect x="1052.5199" y="89" width="0.4533" height="21" fill="#FF0288"><title>Hurl: 0.04%</title></rect>
+    <rect x="1052.9672" y="89" width="0.1323" height="21" fill="#975777"><title>QuakeC: 0.01%</title></rect>
+    <rect x="1053.0935" y="89" width="0.4954" height="21" fill="#913960"><title>eC: 0.05%</title></rect>
+    <rect x="1053.5829" y="89" width="0.1113" height="21" fill="#ff4585"><title>MoonScript: 0.01%</title></rect>
+    <rect x="1053.6881" y="89" width="0.1691" height="21" fill="#ff0c5a"><title>Objective-J: 0.02%</title></rect>
+    <rect x="1053.8513" y="89" width="0.1955" height="21" fill="#5f021f"><title>Futhark: 0.02%</title></rect>
+    <rect x="1054.0407" y="89" width="0.4270" height="21" fill="#f34b7d"><title>C++: 0.04%</title></rect>
+    <rect x="1054.4617" y="89" width="0.6901" height="21" fill="#74283c"><title>Prolog: 0.06%</title></rect>
+    <rect x="1055.1459" y="89" width="0.8638" height="21" fill="#a52f4e"><title>Beef: 0.08%</title></rect>
+    <rect x="1056.0037" y="89" width="0.0902" height="21" fill="#c7254e"><title>jq: 0.01%</title></rect>
+    <rect x="1056.0879" y="89" width="0.1797" height="21" fill="#c8506d"><title>Praat: 0.02%</title></rect>
+    <rect x="1056.2615" y="89" width="0.4533" height="21" fill="#951531"><title>Genshi: 0.04%</title></rect>
+    <rect x="1056.7089" y="89" width="0.5954" height="21" fill="#B5314C"><title>Common Workflow Language: 0.06%</title></rect>
+    <rect x="1057.2983" y="89" width="0.5586" height="21" fill="#F7A8B8"><title>Pact: 0.05%</title></rect>
+    <rect x="1057.8508" y="89" width="0.7270" height="21" fill="#fcd7de"><title>PigLatin: 0.07%</title></rect>
+    <rect x="1058.5718" y="89" width="0.2323" height="21" fill="#E8274B"><title>ABAP: 0.02%</title></rect>
+    <rect x="1058.7981" y="89" width="0.4323" height="21" fill="#C40023"><title>TL-Verilog: 0.04%</title></rect>
+    <rect x="1059.2244" y="89" width="0.1376" height="21" fill="#dc566d"><title>Standard ML: 0.01%</title></rect>
+    <rect x="1059.3559" y="89" width="0.2744" height="21" fill="#882233"><title>Quake: 0.03%</title></rect>
+    <rect x="1059.6243" y="89" width="0.2744" height="21" fill="#b2011d"><title>Stan: 0.03%</title></rect>
+    <rect x="1059.8927" y="89" width="0.4954" height="21" fill="#9a949e"><title>ASL: 0.05%</title></rect>
+    <rect x="1060.3821" y="89" width="0.1218" height="21" fill="#9a949e"><title>Befunge: 0.01%</title></rect>
+    <rect x="1060.4979" y="89" width="0.4060" height="21" fill="#9a949e"><title>BibTeX Style: 0.04%</title></rect>
+    <rect x="1060.8978" y="89" width="0.7533" height="21" fill="#9a949e"><title>COBOL: 0.07%</title></rect>
+    <rect x="1061.6451" y="89" width="0.3270" height="21" fill="#9a949e"><title>CartoCSS: 0.03%</title></rect>
+    <rect x="1061.9661" y="89" width="0.3323" height="21" fill="#9a949e"><title>Charity: 0.03%</title></rect>
+    <rect x="1062.2924" y="89" width="0.4481" height="21" fill="#9a949e"><title>Cool: 0.04%</title></rect>
+    <rect x="1062.7345" y="89" width="0.1902" height="21" fill="#9a949e"><title>Cycript: 0.02%</title></rect>
+    <rect x="1062.9187" y="89" width="0.1691" height="21" fill="#9a949e"><title>DIGITAL Command Language: 0.02%</title></rect>
+    <rect x="1063.0818" y="89" width="0.3586" height="21" fill="#9a949e"><title>DTrace: 0.03%</title></rect>
+    <rect x="1063.4344" y="89" width="1.2585" height="21" fill="#9a949e"><title>RenderScript: 0.12%</title></rect>
+    <rect x="1064.6869" y="89" width="0.2376" height="21" fill="#9a949e"><title>GDB: 0.02%</title></rect>
+    <rect x="1064.9184" y="89" width="0.2112" height="21" fill="#9a949e"><title>HyPhy: 0.02%</title></rect>
+    <rect x="1065.1237" y="89" width="0.6217" height="21" fill="#9a949e"><title>Inform 7: 0.06%</title></rect>
+    <rect x="1065.7394" y="89" width="0.0692" height="21" fill="#9a949e"><title>Ink: 0.01%</title></rect>
+    <rect x="1065.8025" y="89" width="1.3532" height="21" fill="#9a949e"><title>Limbo: 0.13%</title></rect>
+    <rect x="1067.1498" y="89" width="0.5744" height="21" fill="#9a949e"><title>Linear Programming: 0.05%</title></rect>
+    <rect x="1067.7181" y="89" width="0.2691" height="21" fill="#9a949e"><title>Linker Script: 0.02%</title></rect>
+    <rect x="1067.9812" y="89" width="0.4112" height="21" fill="#9a949e"><title>Logos: 0.04%</title></rect>
+    <rect x="1068.3865" y="89" width="1.0006" height="21" fill="#9a949e"><title>LoomScript: 0.09%</title></rect>
+    <rect x="1069.3811" y="89" width="0.1165" height="21" fill="#9a949e"><title>Lumerical Script: 0.01%</title></rect>
+    <rect x="1069.4916" y="89" width="0.1060" height="21" fill="#9a949e"><title>M: 0.01%</title></rect>
+    <rect x="1069.5916" y="89" width="0.3691" height="21" fill="#9a949e"><title>M4: 0.03%</title></rect>
+    <rect x="1069.9547" y="89" width="0.1481" height="21" fill="#9a949e"><title>MiniD: 0.01%</title></rect>
+    <rect x="1070.0968" y="89" width="0.2744" height="21" fill="#9a949e"><title>Module Management System: 0.03%</title></rect>
+    <rect x="1070.3652" y="89" width="0.1113" height="21" fill="#9a949e"><title>Monkey: 0.01%</title></rect>
+    <rect x="1070.4704" y="89" width="0.3165" height="21" fill="#9a949e"><title>Moocode: 0.03%</title></rect>
+    <rect x="1070.7809" y="89" width="0.1323" height="21" fill="#9a949e"><title>Myghty: 0.01%</title></rect>
+    <rect x="1070.9072" y="89" width="0.3007" height="21" fill="#9a949e"><title>NASL: 0.03%</title></rect>
+    <rect x="1071.2019" y="89" width="0.4007" height="21" fill="#9a949e"><title>NSIS: 0.04%</title></rect>
+    <rect x="1071.5966" y="89" width="0.4691" height="21" fill="#9a949e"><title>Oberon: 0.04%</title></rect>
+    <rect x="1072.0597" y="89" width="0.1113" height="21" fill="#9a949e"><title>Opa: 0.01%</title></rect>
+    <rect x="1072.1650" y="89" width="0.1165" height="21" fill="#9a949e"><title>Ox: 0.01%</title></rect>
+    <rect x="1072.2755" y="89" width="0.3744" height="21" fill="#9a949e"><title>Pony: 0.03%</title></rect>
+    <rect x="1072.6439" y="89" width="0.2270" height="21" fill="#9a949e"><title>QMake: 0.02%</title></rect>
+    <rect x="1072.8649" y="89" width="0.4481" height="21" fill="#9a949e"><title>REALbasic: 0.04%</title></rect>
+    <rect x="1073.3069" y="89" width="0.3218" height="21" fill="#9a949e"><title>RPC: 0.03%</title></rect>
+    <rect x="1073.6227" y="89" width="0.3218" height="21" fill="#9a949e"><title>Redcode: 0.03%</title></rect>
+    <rect x="1073.9385" y="89" width="0.4270" height="21" fill="#9a949e"><title>SMT: 0.04%</title></rect>
+    <rect x="1074.3595" y="89" width="0.4849" height="21" fill="#9a949e"><title>SWIG: 0.05%</title></rect>
+    <rect x="1074.8384" y="89" width="0.1323" height="21" fill="#9a949e"><title>Sage: 0.01%</title></rect>
+    <rect x="1074.9647" y="89" width="0.2691" height="21" fill="#9a949e"><title>ShellSession: 0.02%</title></rect>
+    <rect x="1075.2278" y="89" width="0.4691" height="21" fill="#9a949e"><title>Sieve: 0.04%</title></rect>
+    <rect x="1075.6909" y="89" width="1.7690" height="21" fill="#9a949e"><title>Smali: 0.17%</title></rect>
+    <rect x="1077.4538" y="89" width="0.3323" height="21" fill="#9a949e"><title>Tape: 0.03%</title></rect>
+    <rect x="1077.7801" y="89" width="0.4428" height="21" fill="#9a949e"><title>WebIDL: 0.04%</title></rect>
+    <rect x="1078.2169" y="89" width="1.3059" height="21" fill="#9a949e"><title>XProc: 0.12%</title></rect>
+    <rect x="1079.5168" y="89" width="1.0217" height="21" fill="#9a949e"><title>XS: 0.10%</title></rect>
+    <rect x="1080.5324" y="89" width="0.2744" height="21" fill="#9a949e"><title>Zeek: 0.03%</title></rect>
+    <rect x="1080.8008" y="89" width="0.3112" height="21" fill="#dad8d8"><title>PLSQL: 0.03%</title></rect>
+    <rect x="1081.1061" y="89" width="0.3691" height="21" fill="#d3d3d3"><title>Daslang: 0.03%</title></rect>
+    <rect x="1081.4692" y="89" width="0.0902" height="21" fill="#999999"><title>Lasso: 0.01%</title></rect>
+    <rect x="1081.5534" y="89" width="0.1376" height="21" fill="#878787"><title>Hack: 0.01%</title></rect>
+    <rect x="1081.6849" y="89" width="1.4743" height="21" fill="#555555"><title>C: 0.14%</title></rect>
+    <rect x="1083.1532" y="89" width="0.1323" height="21" fill="#3F3F3F"><title>SQF: 0.01%</title></rect>
+    <rect x="1083.2795" y="89" width="0.1323" height="21" fill="#383838"><title>Wren: 0.01%</title></rect>
+    <rect x="1083.4058" y="89" width="0.2112" height="21" fill="#333333"><title>Talon: 0.02%</title></rect>
+    <rect x="1083.6110" y="89" width="0.4375" height="21" fill="#222222"><title>Carbon: 0.04%</title></rect>
+    <rect x="1084.0426" y="89" width="0.5323" height="21" fill="#1F1F1F"><title>Volt: 0.05%</title></rect>
+    <rect x="1084.5688" y="89" width="0.7638" height="21" fill="#1a1a1a"><title>Csound: 0.07%</title></rect>
+    <rect x="1085.3266" y="89" width="0.7849" height="21" fill="#1a1a1a"><title>Csound Document: 0.07%</title></rect>
+    <rect x="1086.1055" y="89" width="0.3060" height="21" fill="#1a1a1a"><title>Csound Score: 0.03%</title></rect>
+    <rect x="1086.4054" y="89" width="0.1744" height="21" fill="#FFF4F3"><title>EmberScript: 0.02%</title></rect>
+    <rect x="1086.5738" y="89" width="0.2481" height="21" fill="#D1E0DB"><title>ALGOL: 0.02%</title></rect>
+    <rect x="1086.8159" y="89" width="0.9638" height="21" fill="#707575"><title>Circom: 0.09%</title></rect>
+    <rect x="1087.7737" y="89" width="0.2323" height="21" fill="#E4E6F3"><title>Click: 0.02%</title></rect>
+  </g>
+</svg>

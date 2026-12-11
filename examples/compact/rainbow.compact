@@ -1,0 +1,5 @@
+pragma language_version >= 0.16;
+
+export circuit paletteSize(): Uint<8> {
+  return 6;
+}
